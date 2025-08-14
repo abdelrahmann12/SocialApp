@@ -1,0 +1,21 @@
+
+
+.login{
+ 
+    width: 100%;
+    justify-content: space-around;
+    border: 1px solid red;
+
+    .animation{
+        /* border: 1px solid red; */
+    }
+
+    .loginForm{
+        h1{
+            font-size: 42px;
+            padding: 40px 100px;
+        }
+        width: 600px;
+        /* border: 1px solid red; */
+    }
+}
